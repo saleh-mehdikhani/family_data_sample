@@ -5,7 +5,7 @@ last_name: Smith
 middle_name: ''
 gender: male
 nickname: ''
-photo_path: ''
+photo_path: imgs/james_smith.jpg
 birth_date: '1992-03-10'
 birth_place: ''
 death_date: ''
