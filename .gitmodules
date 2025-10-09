@@ -1,4 +1,4 @@
 [submodule "family_graph"]
 	path = family_graph
-	url = git@github.com:saleh-mehdikhani/family_graph_sample.git
+	url = https://github.com/saleh-mehdikhani/family_graph_sample.git
 	branch = main

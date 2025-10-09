@@ -1,0 +1,28 @@
+[build]
+  # The command that will be run to build this project
+  command = "./build.sh"
+  
+  # Directory to publish (where the built files will be)
+  publish = "build"
+  
+  # Base directory, if your site is not in the root of the repo
+  base = "."
+
+[build.environment]
+  # Python version for the build environment
+  PYTHON_VERSION = "3.9"
+  # Configure git to clone submodules recursively
+  GIT_SUBMODULE_STRATEGY = "recursive"
+
+# Optional: Configure redirects if needed
+# [[redirects]]
+#   from = "/*"
+#   to = "/index.html"
+#   status = 200
+
+# Optional: Configure headers if needed
+# [[headers]]
+#   for = "/*"
+#   [headers.values]
+#     X-Frame-Options = "DENY"
+#     X-XSS-Protection = "1; mode=block"
